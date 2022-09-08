@@ -14,3 +14,7 @@ https://github.com/orgs/oresat/projects/10/views/6
 https://ibanknatoprad.github.io/oresat-structure/
 
 https://docs.google.com/document/d/1Soc69lLwd4Daysoo-pbrJ2XZK-BtqnOeiNol-kmS4ms/edit
+
+sat finder orbit
+
+https://barionleg.github.io/satellite-tracker/docs/index.html
